@@ -1,0 +1,89 @@
+@charset "UTF-8";
+/* Global */
+body {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    background: #f5f1e8;
+    min-height: 100vh;
+}
+
+/* Navbar */
+.custom-navbar {
+    background: linear-gradient(90deg, #2f6f4e, #3a8f66);
+    padding: 14px 0;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+}
+
+.navbar-brand {
+    font-size: 1.5rem;
+    font-weight: 600;
+    letter-spacing: 1px;
+}
+
+/* Auth container */
+.auth-container {
+    margin-top: 80px;
+    display: flex;
+    justify-content: center;
+}
+
+/* Card */
+.auth-card {
+    background: #ffffff;
+    width: 100%;
+    max-width: 420px;
+    padding: 30px;
+    border-radius: 16px;
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.12);
+}
+
+/* Headings */
+.auth-card h3 {
+    font-weight: 600;
+    color: #2f6f4e;
+}
+
+/* Inputs */
+.form-control,
+.form-select {
+    border-radius: 10px;
+    padding: 10px 12px;
+}
+
+/* Buttons */
+.btn-primary {
+    background: #2f6f4e;
+    border: none;
+}
+
+.btn-primary:hover {
+    background: #255a40;
+}
+
+.btn-success {
+    background: #3a8f66;
+    border: none;
+}
+
+.btn-success:hover {
+    background: #2f6f4e;
+}
+
+/* Driver box */
+.driver-box {
+    background: #f5f1e8;
+    border-radius: 10px;
+    padding: 12px;
+    margin-top: 10px;
+}
+
+/* Links */
+a {
+    color: #2f6f4e;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+a:hover {
+    text-decoration: underline;
+}

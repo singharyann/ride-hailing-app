@@ -1,0 +1,79 @@
+/* GLOBAL */
+body {
+    margin: 0;
+    background: #f5f1e8;
+    font-family: 'Poppins', sans-serif;
+}
+
+/* FORCE GREEN NAVBAR */
+nav.custom-navbar {
+    background: linear-gradient(90deg, #2f6f4e, #3a8f66) !important;
+    padding: 14px 0;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+    position: sticky;
+    top: 0;
+    z-index: 1050;
+}
+
+nav.custom-navbar .navbar-brand {
+    color: #ffffff !important;
+    font-size: 1.6rem;
+    font-weight: 600;
+}
+
+nav.custom-navbar .btn {
+    color: #ffffff;
+    border-color: #ffffff;
+}
+
+nav.custom-navbar .btn:hover {
+    background: #ffffff;
+    color: #2f6f4e;
+}
+
+/* MAIN CONTENT */
+.main-content {
+    padding: 35px;
+    min-height: calc(100vh - 80px);
+}
+
+/* ACTIVE RIDE CARD */
+.active-ride-card {
+    background: #f8fff9;
+    border-left: 5px solid #2f6f4e;
+    border-radius: 16px;
+    box-shadow: 0 12px 30px rgba(0,0,0,0.12);
+}
+
+/* DRIVER MAP */
+#driverMap {
+    height: 300px;
+    width: 100%;
+    border-radius: 12px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+}
+
+/* RIDE CARDS (DYNAMIC) */
+.ride-card {
+    border-radius: 14px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.12);
+    margin-bottom: 20px;
+}
+
+/* OTP & RATING */
+.otp-card,
+.rating-card {
+    width: 320px;
+    border-radius: 16px;
+}
+
+/* MODAL OVERLAY */
+.modal-overlay {
+    position: fixed;
+    inset: 0;
+    background: rgba(0,0,0,0.5);
+    z-index: 9999;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}

@@ -1,0 +1,84 @@
+/* Global */
+body {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    background: #f5f1e8; /* beige */
+    min-height: 100vh;
+}
+
+/* Navbar */
+.custom-navbar {
+    background: linear-gradient(90deg, #2f6f4e, #3a8f66);
+    padding: 15px 0;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+}
+
+.navbar-brand {
+    font-size: 1.6rem;
+    font-weight: 600;
+    letter-spacing: 1px;
+}
+
+/* Main section */
+.main-container {
+    margin-top: 90px;
+    text-align: center;
+}
+
+/* Text */
+.welcome-text {
+    font-weight: 600;
+    color: #2f6f4e;
+}
+
+.subtitle-text {
+    color: #6b7b70;
+    font-size: 0.95rem;
+}
+
+/* Role Cards */
+.role-card {
+    width: 320px;
+    height: 180px;
+    border-radius: 16px;
+    padding: 35px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+}
+
+/* Passenger */
+.passenger-card {
+    background: #2f6f4e;
+    color: white;
+}
+
+.passenger-card:hover {
+    transform: translateY(-8px) scale(1.03);
+    box-shadow: 0 15px 35px rgba(47, 111, 78, 0.4);
+}
+
+/* Driver */
+.driver-card {
+    background: #2e2e2e;
+    color: white;
+}
+
+.driver-card:hover {
+    transform: translateY(-8px) scale(1.03);
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.45);
+}
+
+/* Card Text */
+.role-card h3 {
+    font-weight: 600;
+    margin-bottom: 8px;
+}
+
+.role-card p {
+    font-size: 0.95rem;
+    opacity: 0.9;
+}

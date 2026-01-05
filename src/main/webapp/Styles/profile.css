@@ -1,0 +1,62 @@
+/* GLOBAL */
+body {
+    margin: 0;
+    background: #f5f1e8;
+    font-family: 'Poppins', sans-serif;
+}
+
+/* NAVBAR */
+.custom-navbar {
+    background: linear-gradient(90deg, #2f6f4e, #3a8f66);
+    padding: 14px 0;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+    position: sticky;
+    top: 0;
+    z-index: 1050;
+}
+
+.navbar-brand {
+    color: #ffffff;
+    font-size: 1.6rem;
+    font-weight: 600;
+}
+
+/* MAIN CONTENT */
+.main-content {
+    padding: 25px;
+}
+
+/* PROFILE CARD */
+.profile-card {
+    border-radius: 16px;
+    background: #ffffff;
+    box-shadow: 0 15px 35px rgba(0,0,0,0.12);
+}
+
+/* CARD STYLES */
+.card {
+    border-radius: 14px;
+}
+
+.card-header {
+    background: #ffffff;
+    border-bottom: 1px solid #eee;
+    padding: 15px;
+}
+
+/* LIST ITEMS */
+.list-group-item {
+    border-left: none;
+    border-right: none;
+    transition: background 0.2s;
+}
+
+.list-group-item:hover {
+    background-color: #f5f1e8;
+}
+
+/* RIDE HISTORY SCROLL */
+#rideHistory {
+    max-height: 500px;
+    overflow-y: auto;
+}

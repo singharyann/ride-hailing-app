@@ -1,0 +1,93 @@
+/* Global */
+body {
+    margin: 0;
+    background: #f5f1e8;
+    font-family: 'Poppins', sans-serif;
+}
+
+/* Navbar */
+.custom-navbar {
+    background: linear-gradient(90deg, #2f6f4e, #3a8f66);
+    padding: 14px 0;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+}
+
+
+body {
+    padding-top: -10px;
+}
+
+
+.navbar-brand {
+    font-size: 1.6rem;
+    font-weight: 600;
+}
+
+/* Main layout */
+.main-content {
+    margin-top: 20px;
+    padding: 20px;
+}
+
+/* Map */
+#map {
+    height: 520px;
+    width: 100%;
+    border-radius: 16px;
+    box-shadow: 0 15px 35px rgba(0,0,0,0.15);
+}
+
+/* Booking Card */
+.booking-card {
+    border-radius: 16px;
+    box-shadow: 0 15px 35px rgba(0,0,0,0.12);
+}
+
+/* Driver card */
+.driver-card {
+    background: #f0fff4;
+    border-left: 4px solid #2f6f4e;
+}
+
+/* Search */
+.search-container {
+    position: relative;
+}
+
+.search-results {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    background: white;
+    z-index: 2000;
+    max-height: 250px;
+    overflow-y: auto;
+    border-radius: 0 0 10px 10px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+}
+
+.search-item {
+    padding: 10px 15px;
+    cursor: pointer;
+}
+
+.search-item:hover {
+    background: #f5f1e8;
+}
+
+/* Hide leaflet instructions */
+.leaflet-routing-container {
+    display: none !important;
+}
+
+/* Modal overlay */
+.modal-overlay {
+    position: fixed;
+    inset: 0;
+    background: rgba(0,0,0,0.5);
+    z-index: 9999;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
